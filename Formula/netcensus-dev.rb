@@ -2,28 +2,28 @@
 class NetcensusDev < Formula
   desc "Passive local network connection census and history"
   homepage "https://netcensus.io"
-  version "0.0.1-dev.20261226160701.g0579a2e8072b"
+  version "0.0.1-dev.20261226161753.g1b4952688051"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261226160701.g0579a2e8072b/netcensus_0.0.1-dev.20261226160701.g0579a2e8072b_darwin_arm64.tar.gz"
-      sha256 "fef8412a827eb48b92705838a0125409ad6199c2b5c176363dd33b83650a29c4"
+      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261226161753.g1b4952688051/netcensus_0.0.1-dev.20261226161753.g1b4952688051_darwin_arm64.tar.gz"
+      sha256 "35011e99c611268fafe4ea6a0fc86acba31fbc194dd39bc00b50e594308f5c65"
     end
     on_intel do
-      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261226160701.g0579a2e8072b/netcensus_0.0.1-dev.20261226160701.g0579a2e8072b_darwin_amd64.tar.gz"
-      sha256 "a486a53a06ce7834bc41586e9cc2187b423254a6b37283629f2206215e91778f"
+      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261226161753.g1b4952688051/netcensus_0.0.1-dev.20261226161753.g1b4952688051_darwin_amd64.tar.gz"
+      sha256 "8b6533696664553cd0537d0194fec72f372b2393adbf96a1ccd578ec19fed317"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261226160701.g0579a2e8072b/netcensus_0.0.1-dev.20261226160701.g0579a2e8072b_linux_arm64.tar.gz"
-      sha256 "aeb4faf6f4cb29943e038479be1e2c077ade0f6470d0cfd791bae4d7ebee47c3"
+      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261226161753.g1b4952688051/netcensus_0.0.1-dev.20261226161753.g1b4952688051_linux_arm64.tar.gz"
+      sha256 "8505c8b824db3a60a9ef3ef84de05f2f00263513e11a74b440016bd79d128f33"
     end
     on_intel do
-      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261226160701.g0579a2e8072b/netcensus_0.0.1-dev.20261226160701.g0579a2e8072b_linux_amd64.tar.gz"
-      sha256 "431780beb82e48ca772c50333004fb43dc760daeaf5f57c4fa3a071df839da14"
+      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261226161753.g1b4952688051/netcensus_0.0.1-dev.20261226161753.g1b4952688051_linux_amd64.tar.gz"
+      sha256 "d0e2eb6e944d2bb71e181ea0e581724585d5dcbca42f4b28f9ac96f83beccf61"
     end
   end
 
