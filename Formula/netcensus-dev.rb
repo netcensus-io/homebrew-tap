@@ -2,28 +2,28 @@
 class NetcensusDev < Formula
   desc "Passive local network connection census and history"
   homepage "https://netcensus.io"
-  version "0.0.1-dev.20261228175919.g488113830a49"
+  version "0.0.1-dev.20261228182413.g8fb336b95559"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261228175919.g488113830a49/netcensus_0.0.1-dev.20261228175919.g488113830a49_darwin_arm64.tar.gz"
-      sha256 "7a344659d2b8f0b48143fd656de2d43d3aa674e34d619679b951b20e0f8c4294"
+      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261228182413.g8fb336b95559/netcensus_0.0.1-dev.20261228182413.g8fb336b95559_darwin_arm64.tar.gz"
+      sha256 "584d38e94c85f752bde402e30b8495bd08eaf23348c44a0fbea01b58a3837d48"
     end
     on_intel do
-      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261228175919.g488113830a49/netcensus_0.0.1-dev.20261228175919.g488113830a49_darwin_amd64.tar.gz"
-      sha256 "3d1e4f77ac4e2ecffc2c8bf984a3bc5dbb52a154909afa55f8194554abb29d08"
+      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261228182413.g8fb336b95559/netcensus_0.0.1-dev.20261228182413.g8fb336b95559_darwin_amd64.tar.gz"
+      sha256 "aa1cd8183a793c6569a8e47010250330848bb1a845f5020c8486532f1b357a46"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261228175919.g488113830a49/netcensus_0.0.1-dev.20261228175919.g488113830a49_linux_arm64.tar.gz"
-      sha256 "1c1f2d190263ec747f2e4223ecd91c7b98f56999d707a02d99af5cd36d304d9a"
+      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261228182413.g8fb336b95559/netcensus_0.0.1-dev.20261228182413.g8fb336b95559_linux_arm64.tar.gz"
+      sha256 "38848485be119e37e7701a541bed9e1286a0e8e7bd99ddf5aabae9fd391f1e63"
     end
     on_intel do
-      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261228175919.g488113830a49/netcensus_0.0.1-dev.20261228175919.g488113830a49_linux_amd64.tar.gz"
-      sha256 "61794c80876b0e7666eb3d4d492868358e3ddd81491279b4c08fbb26d3cf3c20"
+      url "https://pkg.netcensus.io/archives/dev/0.0.1-dev.20261228182413.g8fb336b95559/netcensus_0.0.1-dev.20261228182413.g8fb336b95559_linux_amd64.tar.gz"
+      sha256 "97ae843d75df1910ca8ffe6c162b401e7de140b1b7714957f0bee3b2728be9aa"
     end
   end
 
@@ -49,9 +49,10 @@ class NetcensusDev < Formula
 
       The whole machine (root; sees every process):
         sudo -H netcensus sync enroll
-        sudo "$(brew --prefix)/bin/netcensus" install-service --system --copy
-      Run the second command again after every brew upgrade: the root service runs a root-owned
-      copy in /opt/netcensus/bin that brew does not update.
+        sudo "$(brew --prefix)/bin/netcensus" install-service --system --copy --auto-update
+      The root service runs a root-owned copy in /opt/netcensus/bin that brew does not update.
+      With --auto-update that copy checks pkg.netcensus.io about once a day and updates itself.
+      Without it, update the copy with: sudo /opt/netcensus/bin/netcensus update
 
       Never run "sudo brew services": root would run a binary that your user can replace.
     EOS
